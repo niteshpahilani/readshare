@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#E8F5EC"/>
+  <rect x="44" y="44" width="512" height="712" rx="16" fill="#FFFFFF" stroke="#D7E9D7" stroke-width="3"/>
+  <rect x="84" y="96" width="432" height="4" fill="#176B45"/>
+  <rect x="240" y="240" width="120" height="120" rx="24" fill="#176B45"/>
+  <path d="M270 272C270 268.686 272.686 266 276 266H296C299.314 266 302 268.686 302 272V330C302 326.686 299.314 324 296 324H276C272.686 324 270 321.314 270 318V272Z" fill="#E8F5EC"/>
+  <path d="M330 272C330 268.686 327.314 266 324 266H304C300.686 266 298 268.686 298 272V330C298 326.686 300.686 324 304 324H324C327.314 324 330 321.314 330 318V272Z" fill="#D7E9D7"/>
+  <text x="300" y="435" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="600" fill="#104D35">BookBridge</text>
+  <text x="300" y="476" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" fill="#737B73">Community Book Donation</text>
+  <rect x="180" y="530" width="240" height="44" rx="22" fill="#E8F5EC"/>
+  <text x="300" y="558" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#176B45">FREE TO COLLECT</text>
+</svg>
